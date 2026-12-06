@@ -181,10 +181,12 @@ HTML · CSS · JavaScript · No external libraries · Cloudflare Workers
 
 | Contributor | Role |
 |:--|:--|
-| **Sai Prasad**, M.Sc. Agri. Entomology, ASRB NET | Project Designer |
-| Claude Opus 5.5 | Development |
-| OpenAI Astra 6 | Image Generation |
-| Perplexity Sonar 2 | Scientific Reasoning |
+| **Sai Prasad**, M.Sc. Agri. Entomology, ASRB NET | Concept & Science |
+| Claude Opus 5.5 | Code Architecture |
+| OpenAI Astra 6 | Asset Generation |
+| Perplexity Sonar 2 | Scientific review |
+| Github | Repository |
+| Cloudflare | Hosting |
 
 <details>
 <summary><b>Fonts</b></summary>
